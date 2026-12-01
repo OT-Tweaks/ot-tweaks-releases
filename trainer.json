@@ -1,9 +1,11 @@
 {
-  "version": "1.1.1",
-  "sha256": "e5648c27387920c4eeefdcde4afb1b387eb33d37a724fa08b6108290511009ab",
-  "size": 97897472,
-  "url": "https://github.com/OT-Tweaks/ot-tweaks-releases/releases/download/trainer-v1.1.1/OT-Aim-Trainer-1.1.1.exe",
+  "version": "1.2.0",
+  "sha256": "627dcd6dc45d32895a51a8ab4598f47de7457ab0ebd14234b2d2a15c8f9ac466",
+  "size": 97916000,
+  "url": "https://github.com/OT-Tweaks/ot-tweaks-releases/releases/download/trainer-v1.2.0/OT-Aim-Trainer-1.2.0.exe",
   "notes": [
-    "Fixed: Sens Finder targets could appear under the floor, so nothing showed up"
+    "Sens Finder is about 3x more accurate, adds extra checks when unsure, and can combine your last tests",
+    "Coaching tips after drills: overshoot, stopping short, clicking too early and more",
+    "Today's routine: 5 drills picked for you, about 6 minutes"
   ]
 }
